@@ -1,0 +1,11 @@
+.booking { padding: 32px; background: white; border-radius: 16px; }
+.booking h2 { font-size: 20px; line-height: 24px; font-weight: 600; }
+.subtitle { margin-top: 8px; color: var(--gray); }
+.form { display: grid; gap: 24px; margin-top: 24px; }
+.fields { display: grid; gap: 16px; }
+.fields input, .fields textarea { display: block; width: 100%; padding: 12px 20px; background: var(--inputs); border: 1px solid transparent; border-radius: 12px; color: var(--main); }
+.fields input { height: 48px; }
+.fields textarea { height: 88px; resize: vertical; }
+.fields input::placeholder, .fields textarea::placeholder { color: var(--gray); opacity: 1; }
+.fields input[aria-invalid='true'] { border-color: #b42318; }
+.error { font-size: 12px; line-height: 16px; color: #b42318; }

@@ -1,5 +1,5 @@
 import axios from 'axios';
-import type { Car, CarFilters, CarsResponse, FilterOptions } from '@/types/car';
+import type { BookingRequest, BookingResponse, Car, CarFilters, CarsResponse, FilterOptions } from '@/types/car';
 
 const api = axios.create({
   baseURL: 'https://car-rental-api.goit.study',
@@ -23,5 +23,10 @@ export async function fetchFilterOptions(signal?: AbortSignal): Promise<FilterOp
 
 export async function fetchCar(id: string, signal?: AbortSignal): Promise<Car> {
   const { data } = await api.get<Car>(`/cars/${encodeURIComponent(id)}`, { signal });
+  return data;
+}
+
+export async function createBooking(carId: string, values: BookingRequest): Promise<BookingResponse> {
+  const { data } = await api.post<BookingResponse>(`/cars/${encodeURIComponent(carId)}/booking-requests`, values);
   return data;
 }
