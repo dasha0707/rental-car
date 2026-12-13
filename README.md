@@ -87,3 +87,7 @@ public/         Static design assets
 Daria Ryzhkova — [GitHub](https://github.com/dasha0707)
 
 Educational project for the GoIT Full Stack Developer course.
+
+## Live Demo
+
+https://rental-car-five-pi.vercel.app
