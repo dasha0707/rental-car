@@ -1,0 +1,23 @@
+.card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.photo { position: relative; height: 268px; border-radius: 14px; overflow: hidden; background: var(--badges); }
+.photo img { object-fit: cover; }
+.photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #12141780 2.5%, transparent 41%); pointer-events: none; }
+.description { display: grid; gap: 8px; }
+.heading { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.heading h2 { font-size: 16px; line-height: 20px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.heading h2 span { color: var(--accent); }
+.heading p { flex-shrink: 0; }
+.info { background: var(--background); border-radius: 8px; padding: 8px; display: grid; gap: 4px; font-size: 12px; line-height: 16px; font-weight: 400; }
+.info p { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.info span { white-space: nowrap; }
+.info span:not(:last-child) { border-right: 1px solid var(--gray-light); padding-right: 6px; }
+.info span:last-child { overflow: hidden; text-overflow: ellipsis; }
+.button { width: 100%; margin-top: 8px; }
