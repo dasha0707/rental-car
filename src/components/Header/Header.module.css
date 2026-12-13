@@ -1,0 +1,5 @@
+.header { background: var(--white); border-bottom: 1px solid var(--badges); }
+.inner { height: 67px; display: flex; justify-content: space-between; align-items: center; }
+.logo { display: flex; align-items: center; }
+.nav { display: flex; gap: 32px; align-items: center; }
+.nav a:hover, .active { color: var(--accent); text-decoration: underline; }
